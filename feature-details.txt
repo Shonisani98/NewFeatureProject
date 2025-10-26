@@ -1,0 +1,1 @@
+This feature adds tagging and search functionality to blog posts.
